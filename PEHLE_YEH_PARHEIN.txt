@@ -1,0 +1,16 @@
+NEXUS AI - APK banane ke steps (PC se, GitHub par)
+
+1. Is zip ko unzip karein. Andar "NexusAI" folder milega.
+   (Windows: View > Show > Hidden items on karein, taake .github folder nazar aaye.)
+2. GitHub par NAYI repository banayen (purani delete kar dein ya nayi bana lein).
+3. "uploading an existing file" par click karein.
+4. NexusAI folder ke ANDAR ki saari cheezein select karke drag karein:
+   app, gradle, .github, extras, build.gradle.kts, settings.gradle.kts,
+   gradle.properties, README.md, .gitignore
+   (NexusAI folder khud drag na karein, sirf uske andar ki cheezein.)
+5. Commit changes dabayen.
+6. Actions tab > "Build debug APK" > 5-10 minute baad tick aane par
+   neeche Artifacts se NexusAI-debug-apk download karein. Zip kholne par app-debug.apk milegi.
+
+Repo mein Code tab par yeh nazar aana chahiye:
+  app/   gradle/   .github/   extras/   build.gradle.kts   settings.gradle.kts
